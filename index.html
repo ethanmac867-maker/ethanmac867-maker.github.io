@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ethan MacIntyre | Engineering Portfolio</title>
+<meta name="claude:search" content="Engineering portfolio of Ethan MacIntyre, a student at Carroll Community College. It presents two team projects: an autonomous Lego EV3 delivery robot and an EMG-controlled prosthetic hand, with photos, videos, design notes and test results. Styled like a lab notebook on grid paper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f2;--paper:#fbfcfa;--ink:#14213a;--mute:#4a5568;--line:#c9d3c4;--pen:#2456a8;--red:#c8372d;--grid:rgba(36,86,168,.09);color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1620;--paper:#141d29;--ink:#e6ecf5;--mute:#9aa8bb;--line:#2a3646;--pen:#7fb0ff;--red:#ff7a6e;--grid:rgba(127,176,255,.08);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1620;--paper:#141d29;--ink:#e6ecf5;--mute:#9aa8bb;--line:#2a3646;--pen:#7fb0ff;--red:#ff7a6e;--grid:rgba(127,176,255,.08);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 "Source Serif 4",Georgia,serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.nav,.btn,dt,figcaption{font-family:Archivo,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--pen)}
+:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+.nav{display:flex;justify-content:flex-end;align-items:center;gap:16px;padding:18px 0;font-weight:700;flex-wrap:wrap}
+.nav nav{display:flex;gap:22px;font-weight:500}
+.nav a{color:var(--ink);text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.hero{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;border-bottom:2px solid var(--red)}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;padding-top:40px;padding-bottom:64px}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:.98;letter-spacing:-.025em;font-weight:800;margin:0 0 20px}
+.lede{font-size:1.25rem;max-width:34em;margin:0 0 14px}
+.sub{color:var(--mute);max-width:34em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border:2px solid var(--ink);border-radius:4px;color:var(--ink);text-decoration:none;font-weight:700;font-size:1rem}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--pen)}
+.portrait{margin:0;justify-self:end;max-width:340px;width:100%}
+.portrait img{width:100%;height:auto;display:block;border:2px solid var(--ink);border-radius:4px;box-shadow:10px 10px 0 var(--pen)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 8px}
+h3{font-size:1.25rem;margin:40px 0 8px;font-weight:700}
+.entry{display:grid;grid-template-columns:260px 1fr;gap:48px;margin-top:28px}
+.facts{margin:0;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--red);align-self:start;font-size:.95rem;line-height:1.5}
+.facts dt{font-weight:700;margin-top:14px}
+.facts dt:first-child{margin-top:0}
+.facts dd{margin:2px 0 0;color:var(--mute)}
+.story{min-width:0}
+.story h3:first-child{margin-top:0}
+p{margin:0 0 14px;max-width:38em}
+figure{margin:20px 0}
+figure img,video{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:4px;background:var(--paper)}
+figcaption{font-size:.88rem;color:var(--mute);margin-top:8px;font-weight:500}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.pair figure{margin:20px 0 0}
+.fit img{object-fit:contain;max-height:520px}
+ol.time{padding-left:20px;max-width:38em}
+ol.time li{margin-bottom:6px}
+ul.tight{padding-left:20px;max-width:38em}
+ul.tight li{margin-bottom:6px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:16px 0 0;list-style:none}
+.skills li{border:1px solid var(--line);background:var(--paper);padding:6px 14px;border-radius:999px;font-family:Archivo,Arial,sans-serif;font-weight:500;font-size:.95rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+footer{padding:36px 0 48px;color:var(--mute);font-size:.95rem}
+@media (max-width:820px){.hero .wrap,.entry,.about{grid-template-columns:1fr;gap:28px}.portrait{justify-self:start;max-width:260px}section{padding:52px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap" style="display:block;padding-bottom:0"><div class="nav"><nav aria-label="Sections"><a href="#robot">EV3 robot</a><a href="#hand">Prosthetic hand</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></div>
+<div class="wrap">
+<div>
+<h1>Ethan MacIntyre</h1>
+<p class="lede">I’m an engineering student who likes building things that move and sense.</p>
+<p class="sub">I study engineering at Carroll Community College and I completed the STEM Scholars honors program in spring 2026. Two projects so far: a delivery robot I led a team to build, and a prosthetic hand that closes when it reads muscle signals.</p>
+<div class="btns"><a class="btn solid" href="#robot">See my projects</a><a class="btn" href="mailto:ethanmac867@gmail.com">Email me</a></div>
+</div>
+<figure class="portrait"><img src="images/portrait.jpg" alt="Portrait photo of me standing in front of a brick wall"></figure>
+</div>
+</header>
+
+<main>
+<section id="robot"><div class="wrap">
+<h2>Autonomous Lego EV3 Robot</h2>
+<p class="sub" style="margin:0">A robot that delivers two packages to separate drop-off points without blocking other robots.</p>
+<div class="entry">
+<dl class="facts"><dt>My role</dt><dd>Team leader</dd><dt>Team</dt><dd>Hairless Chimps: Kyle Few, Owen Van Splinter, and Frank Schaefer, with me as leader</dd><dt>When</dt><dd>October to December 2025</dd><dt>Built with</dt><dd>Lego EV3 Mindstorms, block-based programming, lab notebook</dd></dl>
+<div class="story">
+<h3>The challenge</h3>
+<p>Build and program a robot that starts with two packages loaded, drives a taped course on its own, and delivers them to different drop-off locations while staying out of other robots’ way.</p>
+<h3>Two designs</h3>
+<p>Our first build used a claw to hold the packages and a dropper mounted on top. The claw was inefficient for carrying more than one package, and the top-mounted dropper made packages bounce unpredictably. The final robot carries both packages, uses tank treads for clean 90° turns, and has a dropper mechanism that makes delivery simple.</p>
+<div class="pair"><figure><img src="images/claw.jpg" alt="First EV3 robot design with a claw" loading="lazy"><figcaption>First design: claw</figcaption></figure><figure><img src="images/dropper.jpg" alt="Second EV3 robot design with a dropper on top" loading="lazy"><figcaption>First design: dropper on top</figcaption></figure></div>
+<figure><img src="images/final.jpg" alt="Final EV3 robot design with tank treads and a dropper mechanism" loading="lazy"><figcaption>Final design</figcaption></figure>
+<h3>Planning and documentation</h3>
+<p>I kept the lab notebook and recorded progress after every meeting. The notebook page below lays out the robot’s route step by step. The route map marks every stop, with a two-second pause at each one. We scheduled ten tasks from October through mid-December, from notebook setup to final optimization and documentation. Troubleshooting took longer than planned because of programming errors and early hardware problems.</p>
+<div class="pair"><figure><img src="images/notebook.jpg" alt="Lab notebook page listing the robot’s step-by-step route" loading="lazy"><figcaption>Notebook page: the robot’s route, step by step</figcaption></figure><figure><img src="images/map.jpg" alt="Printed course map with the planned route drawn on it" loading="lazy"><figcaption>Course map with the planned route</figcaption></figure></div>
+<figure><img src="images/gantt.jpg" alt="Gantt chart of ten project tasks from October to December 2025" loading="lazy"><figcaption>Project schedule</figcaption></figure>
+<h3>Programming</h3>
+<p>The program is split into turning routines that rejoin to run the block dropper. Two driving functions handle two modes: one drives a set number of degrees, and the other drives by color.</p>
+<h3>Testing and the fix</h3>
+<p>We built a test course from black electrical tape. The robot did not drive straight or turn exactly 90°, which pointed to a drive or hardware problem. We suspected a motor imbalance, with one motor stronger than the other. Weakening the left motor in code improved accuracy, and the robot followed the course more reliably.</p>
+<figure><video controls preload="metadata" playsinline src="videos/robot.mp4"></video><figcaption>Robot test run</figcaption></figure>
+</div></div>
+</div></section>
+
+<section id="hand"><div class="wrap">
+<h2>Smart Prosthetic Hand</h2>
+<p class="sub" style="margin:0">A low-cost prosthetic hand that closes when it senses the muscle signal from a flexed muscle.</p>
+<div class="entry">
+<dl class="facts"><dt>My role</dt><dd>Lead programmer</dd><dt>Team</dt><dd>Eli Early and Leah Clary, with me as lead programmer</dd><dt>When</dt><dd>September 2025 to May 2026, through the STEM Scholars program</dd><dt>Built with</dt><dd>Arduino IDE, custom EMG circuit, servo motors, 3D-printed housing</dd><dt>Materials cost</dt><dd>$248.32 total</dd></dl>
+<div class="story">
+<h3>The goal</h3>
+<p>Create a cost-effective hand prosthesis that responds to muscle signals and copies the movement. When you move a muscle, small electrical signals travel through the nerves to it. Electromyography (EMG) reads those signals through electrodes on the skin.</p>
+<h3>When the sensor failed, we built our own</h3>
+<p>Our commercial MyoWare sensor could not read the raw EMG signal, could not hold a steady power supply, and could not pass data to the Arduino. Instead of waiting on new parts, we designed and built our own EMG circuit and wired it on a breadboard. We used the Instructables guide <a href="https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/" target="_blank" rel="noopener">Muscle EMG Sensor for a Microcontroller</a> as a resource to help us construct the breadboard.</p>
+<div class="pair"><figure><img src="images/arm.jpg" alt="MyoWare sensor attached to a muscle and wired to an Arduino-style board and servos" loading="lazy"><figcaption>Early test with the MyoWare sensor</figcaption></figure><figure><img src="images/ref.jpg" alt="Top view of our EMG circuit on a breadboard with four chip boards and jumper wires" loading="lazy"><figcaption>Our EMG circuit built on a breadboard</figcaption></figure></div>
+<figure class="fit"><img src="images/schematic.jpg" alt="Block diagram: EMG signal in, INA106U, two TL072 stages, EMG signal out" loading="lazy"><figcaption>Block diagram of the signal path: EMG signal in, INA106U, two TL072 stages, EMG signal out</figcaption></figure>
+<h3>Build timeline</h3>
+<ol class="time"><li>December 2025: finalized the plan and ordered materials.</li><li>January 2026: started prototyping the hand, researched muscle signal capture, and wrote code.</li><li>February: some ordered materials caused problems, so we began troubleshooting.</li><li>March: ordered parts to build our own circuit.</li><li>April: finished the circuit, assembled everything, ran trials, and presented at a conference. The prototype worked.</li></ol>
+<h3>Electrode placement</h3>
+<p>The red electrode sits at the end of the muscle and averages the signal. The blue one sits in the middle of the muscle and captures most of it. The black one is the reference that filters out background noise. All three capture signals, and the output is in millivolts. Our final test used the extensor digitorum to get the best signal.</p>
+<figure class="fit"><img src="images/electrode.jpg" alt="Three electrodes placed on a muscle: red, blue and black" loading="lazy"><figcaption>Electrode placement on the muscle</figcaption></figure>
+<h3>The code</h3>
+<p>I wrote the program in the Arduino IDE, in a language similar to C++. It averages the last 10 EMG readings to smooth the signal. When the smoothed reading passes a threshold (50 to close, 30 to open), the program drives five servo motors between an open and a closed position. I debugged it and adjusted the thresholds during testing.</p>
+<h3>Final prototype</h3>
+<p>The hand closes when the muscle flexes. A 3D-printed housing holds every component so the whole prosthesis can be carried in one piece.</p>
+<figure class="fit"><img src="images/hand.jpg" alt="Final 3D-printed hand with five servo motors, battery pack and Arduino-style board" loading="lazy"><figcaption>Final model</figcaption></figure>
+<div class="pair"><figure><img src="images/poster.jpg" alt="Project poster number 12 beside the prosthetic hand on a table" loading="lazy"><figcaption>Poster 12 at the conference</figcaption></figure><figure><img src="images/demo.jpg" alt="A team member demonstrating the prosthetic hand to visitors" loading="lazy"><figcaption>Demonstrating the hand to visitors</figcaption></figure></div>
+<div class="pair"><figure><video controls preload="metadata" playsinline src="videos/demo.mp4"></video><figcaption>Hand demo at the conference</figcaption></figure><figure><video controls preload="metadata" playsinline src="videos/bench.mp4"></video><figcaption>Testing at the bench</figcaption></figure></div>
+<h3>What we would do next</h3>
+<ul class="tight"><li>Fit the motors, battery and microcontroller into a smaller housing.</li><li>Add a tension mechanism that pulls the hand back open to its resting position.</li><li>Improve the code so each finger can move on its own.</li><li>Test electrodes on more flexor and extensor muscles.</li></ul>
+</div></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div><h2>About me</h2>
+<p>I’m studying engineering at Carroll Community College in Westminster, Maryland, and I was part of the STEM Scholars selective honors cohort from 2024 until I finished the program in spring 2026. I’ve also worked as a stocking team associate at Walmart in Hampstead, Maryland, since 2023.</p>
+<p>My projects taught me to plan work in a lab notebook, keep a team on schedule, and debug a problem until I find the cause.</p></div>
+<div><h2>Skills</h2>
+<ul class="skills"><li>Arduino IDE (C++-style code)</li><li>Lego EV3 block programming</li><li>EMG circuit wiring</li><li>Debugging and testing</li><li>Lab notebook documentation</li><li>Team leadership</li><li>MS Office</li></ul></div>
+</div></section>
+
+<section id="contact" style="border-bottom:0"><div class="wrap">
+<h2>Contact</h2>
+<p>I’m looking for engineering opportunities where I can keep building. Email me at <a href="mailto:ethanmac867@gmail.com">ethanmac867@gmail.com</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap">Manchester, Maryland</div></footer>
+</body>
+</html>
