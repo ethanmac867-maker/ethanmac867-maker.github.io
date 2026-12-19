@@ -73,7 +73,7 @@ footer{padding:36px 0 48px;color:var(--mute);font-size:.95rem}
 <p class="sub">I study engineering at Carroll Community College and I completed the STEM Scholars honors program in spring 2026. Two projects so far: a delivery robot I led a team to build, and a prosthetic hand that closes when it reads muscle signals.</p>
 <div class="btns"><a class="btn solid" href="#robot">See my projects</a><a class="btn" href="mailto:ethanmac867@gmail.com">Email me</a></div>
 </div>
-<figure class="portrait"><img src="images/portrait.jpg" alt="Portrait photo of me standing in front of a brick wall"></figure>
+<figure class="portrait"><img src="portrait.jpg" alt="Portrait photo of me standing in front of a brick wall"></figure>
 </div>
 </header>
 
@@ -88,17 +88,17 @@ footer{padding:36px 0 48px;color:var(--mute);font-size:.95rem}
 <p>Build and program a robot that starts with two packages loaded, drives a taped course on its own, and delivers them to different drop-off locations while staying out of other robots’ way.</p>
 <h3>Two designs</h3>
 <p>Our first build used a claw to hold the packages and a dropper mounted on top. The claw was inefficient for carrying more than one package, and the top-mounted dropper made packages bounce unpredictably. The final robot carries both packages, uses tank treads for clean 90° turns, and has a dropper mechanism that makes delivery simple.</p>
-<div class="pair"><figure><img src="images/claw.jpg" alt="First EV3 robot design with a claw" loading="lazy"><figcaption>First design: claw</figcaption></figure><figure><img src="images/dropper.jpg" alt="Second EV3 robot design with a dropper on top" loading="lazy"><figcaption>First design: dropper on top</figcaption></figure></div>
-<figure><img src="images/final.jpg" alt="Final EV3 robot design with tank treads and a dropper mechanism" loading="lazy"><figcaption>Final design</figcaption></figure>
+<div class="pair"><figure><img src="claw.jpg" alt="First EV3 robot design with a claw" loading="lazy"><figcaption>First design: claw</figcaption></figure><figure><img src="dropper.jpg" alt="Second EV3 robot design with a dropper on top" loading="lazy"><figcaption>First design: dropper on top</figcaption></figure></div>
+<figure><img src="final.jpg" alt="Final EV3 robot design with tank treads and a dropper mechanism" loading="lazy"><figcaption>Final design</figcaption></figure>
 <h3>Planning and documentation</h3>
 <p>I kept the lab notebook and recorded progress after every meeting. The notebook page below lays out the robot’s route step by step. The route map marks every stop, with a two-second pause at each one. We scheduled ten tasks from October through mid-December, from notebook setup to final optimization and documentation. Troubleshooting took longer than planned because of programming errors and early hardware problems.</p>
-<div class="pair"><figure><img src="images/notebook.jpg" alt="Lab notebook page listing the robot’s step-by-step route" loading="lazy"><figcaption>Notebook page: the robot’s route, step by step</figcaption></figure><figure><img src="images/map.jpg" alt="Printed course map with the planned route drawn on it" loading="lazy"><figcaption>Course map with the planned route</figcaption></figure></div>
-<figure><img src="images/gantt.jpg" alt="Gantt chart of ten project tasks from October to December 2025" loading="lazy"><figcaption>Project schedule</figcaption></figure>
+<div class="pair"><figure><img src="notebook.jpg" alt="Lab notebook page listing the robot’s step-by-step route" loading="lazy"><figcaption>Notebook page: the robot’s route, step by step</figcaption></figure><figure><img src="map.jpg" alt="Printed course map with the planned route drawn on it" loading="lazy"><figcaption>Course map with the planned route</figcaption></figure></div>
+<figure><img src="gantt.jpg" alt="Gantt chart of ten project tasks from October to December 2025" loading="lazy"><figcaption>Project schedule</figcaption></figure>
 <h3>Programming</h3>
 <p>The program is split into turning routines that rejoin to run the block dropper. Two driving functions handle two modes: one drives a set number of degrees, and the other drives by color.</p>
 <h3>Testing and the fix</h3>
 <p>We built a test course from black electrical tape. The robot did not drive straight or turn exactly 90°, which pointed to a drive or hardware problem. We suspected a motor imbalance, with one motor stronger than the other. Weakening the left motor in code improved accuracy, and the robot followed the course more reliably.</p>
-<figure><video controls preload="metadata" playsinline src="videos/robot.mp4"></video><figcaption>Robot test run</figcaption></figure>
+<figure><video controls preload="metadata" playsinline src="robot.mp4"></video><figcaption>Robot test run</figcaption></figure>
 </div></div>
 </div></section>
 
@@ -112,20 +112,20 @@ footer{padding:36px 0 48px;color:var(--mute);font-size:.95rem}
 <p>Create a cost-effective hand prosthesis that responds to muscle signals and copies the movement. When you move a muscle, small electrical signals travel through the nerves to it. Electromyography (EMG) reads those signals through electrodes on the skin.</p>
 <h3>When the sensor failed, we built our own</h3>
 <p>Our commercial MyoWare sensor could not read the raw EMG signal, could not hold a steady power supply, and could not pass data to the Arduino. Instead of waiting on new parts, we designed and built our own EMG circuit and wired it on a breadboard. We used the Instructables guide <a href="https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/" target="_blank" rel="noopener">Muscle EMG Sensor for a Microcontroller</a> as a resource to help us construct the breadboard.</p>
-<div class="pair"><figure><img src="images/arm.jpg" alt="MyoWare sensor attached to a muscle and wired to an Arduino-style board and servos" loading="lazy"><figcaption>Early test with the MyoWare sensor</figcaption></figure><figure><img src="images/ref.jpg" alt="Top view of our EMG circuit on a breadboard with four chip boards and jumper wires" loading="lazy"><figcaption>Our EMG circuit built on a breadboard</figcaption></figure></div>
-<figure class="fit"><img src="images/schematic.jpg" alt="Block diagram: EMG signal in, INA106U, two TL072 stages, EMG signal out" loading="lazy"><figcaption>Block diagram of the signal path: EMG signal in, INA106U, two TL072 stages, EMG signal out</figcaption></figure>
+<div class="pair"><figure><img src="arm.jpg" alt="MyoWare sensor attached to a muscle and wired to an Arduino-style board and servos" loading="lazy"><figcaption>Early test with the MyoWare sensor</figcaption></figure><figure><img src="ref.jpg" alt="Top view of our EMG circuit on a breadboard with four chip boards and jumper wires" loading="lazy"><figcaption>Our EMG circuit built on a breadboard</figcaption></figure></div>
+<figure class="fit"><img src="schematic.jpg" alt="Block diagram: EMG signal in, INA106U, two TL072 stages, EMG signal out" loading="lazy"><figcaption>Block diagram of the signal path: EMG signal in, INA106U, two TL072 stages, EMG signal out</figcaption></figure>
 <h3>Build timeline</h3>
 <ol class="time"><li>December 2025: finalized the plan and ordered materials.</li><li>January 2026: started prototyping the hand, researched muscle signal capture, and wrote code.</li><li>February: some ordered materials caused problems, so we began troubleshooting.</li><li>March: ordered parts to build our own circuit.</li><li>April: finished the circuit, assembled everything, ran trials, and presented at a conference. The prototype worked.</li></ol>
 <h3>Electrode placement</h3>
 <p>The red electrode sits at the end of the muscle and averages the signal. The blue one sits in the middle of the muscle and captures most of it. The black one is the reference that filters out background noise. All three capture signals, and the output is in millivolts. Our final test used the extensor digitorum to get the best signal.</p>
-<figure class="fit"><img src="images/electrode.jpg" alt="Three electrodes placed on a muscle: red, blue and black" loading="lazy"><figcaption>Electrode placement on the muscle</figcaption></figure>
+<figure class="fit"><img src="electrode.jpg" alt="Three electrodes placed on a muscle: red, blue and black" loading="lazy"><figcaption>Electrode placement on the muscle</figcaption></figure>
 <h3>The code</h3>
 <p>I wrote the program in the Arduino IDE, in a language similar to C++. It averages the last 10 EMG readings to smooth the signal. When the smoothed reading passes a threshold (50 to close, 30 to open), the program drives five servo motors between an open and a closed position. I debugged it and adjusted the thresholds during testing.</p>
 <h3>Final prototype</h3>
 <p>The hand closes when the muscle flexes. A 3D-printed housing holds every component so the whole prosthesis can be carried in one piece.</p>
-<figure class="fit"><img src="images/hand.jpg" alt="Final 3D-printed hand with five servo motors, battery pack and Arduino-style board" loading="lazy"><figcaption>Final model</figcaption></figure>
-<div class="pair"><figure><img src="images/poster.jpg" alt="Project poster number 12 beside the prosthetic hand on a table" loading="lazy"><figcaption>Poster 12 at the conference</figcaption></figure><figure><img src="images/demo.jpg" alt="A team member demonstrating the prosthetic hand to visitors" loading="lazy"><figcaption>Demonstrating the hand to visitors</figcaption></figure></div>
-<div class="pair"><figure><video controls preload="metadata" playsinline src="videos/demo.mp4"></video><figcaption>Hand demo at the conference</figcaption></figure><figure><video controls preload="metadata" playsinline src="videos/bench.mp4"></video><figcaption>Testing at the bench</figcaption></figure></div>
+<figure class="fit"><img src="hand.jpg" alt="Final 3D-printed hand with five servo motors, battery pack and Arduino-style board" loading="lazy"><figcaption>Final model</figcaption></figure>
+<div class="pair"><figure><img src="poster.jpg" alt="Project poster number 12 beside the prosthetic hand on a table" loading="lazy"><figcaption>Poster 12 at the conference</figcaption></figure><figure><img src="demo.jpg" alt="A team member demonstrating the prosthetic hand to visitors" loading="lazy"><figcaption>Demonstrating the hand to visitors</figcaption></figure></div>
+<div class="pair"><figure><video controls preload="metadata" playsinline src="demo.mp4"></video><figcaption>Hand demo at the conference</figcaption></figure><figure><video controls preload="metadata" playsinline src="bench.mp4"></video><figcaption>Testing at the bench</figcaption></figure></div>
 <h3>What we would do next</h3>
 <ul class="tight"><li>Fit the motors, battery and microcontroller into a smaller housing.</li><li>Add a tension mechanism that pulls the hand back open to its resting position.</li><li>Improve the code so each finger can move on its own.</li><li>Test electrodes on more flexor and extensor muscles.</li></ul>
 </div></div>
